@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GM论坛勋章百宝箱
 // @namespace    http://tampermonkey.net/
-// @version      2.8.9
+// @version      2.8.10
 // @description  主要用于管理GM论坛的个人勋章，查看其他勋章属性请下载【勋章放大镜】
 // @match        https://www.gamemale.com/wodexunzhang-showxunzhang.html?action=my
 // @match        https://www.gamemale.com/plugin.php?id=wodexunzhang:showxunzhang&action=my
@@ -809,7 +809,9 @@
             "蘑菇舞会",
             "验腐仪器",
             "大肥鱼与小伙伴㊕",
+            "大肥鱼与小伙伴㊊³",
             "落墨成章㊕",
+            "落墨成章㊊³",
             "涌动的石像核心",
             "非洲之星",
         ],
