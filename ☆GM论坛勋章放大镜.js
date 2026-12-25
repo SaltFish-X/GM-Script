@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         勋章放大镜
 // @namespace    http://tampermonkey.net/
-// @version      2.9.5
+// @version      2.9.6
 // @description  泥潭勋章属性展示！
 // @author       轶致
 // @match        https://www.gamemale.com/wodexunzhang-showxunzhang.html*
@@ -5499,6 +5499,115 @@ var 放大镜内容映射表 = {
 【等级4】4% 回帖血液+4、发帖堕落-4▕▏升级条件：消耗-3血液
 【等级5】4% 回帖血液+4、发帖堕落-4▕▏升级条件：消耗-4血液
 【 Max 】4% 回帖堕落-4、发帖血液+4`,
+'『放血疗法』': `『放血疗法』
+【勋章类型】剧情
+【入手条件】血液 >= 1
+【商店售价】0旅程
+【 Max 】100% 发帖血液 0`,
+'验腐仪器': `验腐仪器
+【勋章类型】奖品
+【入手条件】无
+【商店售价】0金币
+【 Max 】1% 回帖血液+1、发帖血液+1`,
+'大肥鱼与小伙伴㊊³': `大肥鱼与小伙伴㊊³
+【勋章类型】奖品
+【入手条件】<a href="/thread-199785-1-1.html" target="_blank">CGAI板块长期活动（点击跳转）</a>
+【商店售价】无
+【 Max 】20% 回帖金币+1 血液+1、发帖金币+1 血液+1`,
+'落墨成章㊊³': `落墨成章㊊³
+【勋章类型】奖品
+【入手条件】<a href="/thread-200280-1-1.html" target="_blank">文学区长期版块征文活动（点击跳转）</a>
+【商店售价】无
+【 Max 】20% 回帖金币+1 血液+1、发帖金币+1 血液+1`,
+'涌动的石像核心': `涌动的石像核心
+【勋章类型】奖品
+【入手条件】参与活动【星矿神移】并完整参与活动
+【商店售价】无
+【 Max 】1% 发帖金币+1`,
+'非洲之星': `非洲之星
+【勋章类型】奖品
+【入手条件】参与活动【星矿神移】并完成任意成就
+【商店售价】无
+【 Max 】2% 回帖金币+1`,
+'不动明王・赵无极': `不动明王・赵无极
+【勋章类型】真人男从
+【入手条件】入手条件：追随 >= 20
+【商店售价】666血液
+【等级1】5% 回帖血液+1、发帖血液+1▕▏升级条件：消耗66咒术
+【等级2】7% 回帖血液+2、发帖血液+2▕▏升级条件：消耗666血液
+【 Max 】13% 回帖血液+3、发帖血液+5`,
+'不动明王・赵无极': `不动明王・赵无极
+【勋章类型】真人男从
+【入手条件】入手条件：追随 >= 20
+【商店售价】666血液
+【等级1】5% 回帖血液+1、发帖血液+1▕▏升级条件：消耗66咒术
+【等级2】7% 回帖血液+2、发帖血液+2▕▏升级条件：消耗666血液
+【 Max 】13% 回帖血液+3、发帖血液+5`,
+'恩尼斯 德尔 玛（Ennis Del Mar）': `恩尼斯 德尔 玛（Ennis Del Mar）
+【勋章类型】真人男从
+【入手条件】入手条件：旅程 >= 19
+【商店售价】520金币
+【等级1】5% 回帖血液+1▕▏升级条件：消耗521血液
+【等级2】勋章博物馆资料暂缺
+【等级3】勋章博物馆资料暂缺
+【等级4】勋章博物馆资料暂缺
+【 Max 】勋章博物馆资料暂缺`,
+'杰克 特威斯特（Jack Twist）': `杰克 特威斯特（Jack Twist）
+【勋章类型】真人男从
+【入手条件】入手条件：旅程 >= 19
+【商店售价】521金币
+【等级1】5% 回帖金币+1▕▏升级条件：消耗521血液
+【等级2】勋章博物馆资料暂缺
+【等级3】勋章博物馆资料暂缺
+【等级4】勋章博物馆资料暂缺
+【 Max 】12% 回帖金币+3 堕落+1`,
+'小白': `小白
+【勋章类型】真人男从
+【入手条件】入手条件：发帖数 >= 79
+【商店售价】325金币
+【等级1】30% 回帖血液+1▕▏升级条件：主题数≥5
+【等级2】2% 回帖旅程+1▕▏升级条件：追随≥40
+【 Max 】3% 回帖旅程+1`,
+'虎魄金锋': `虎魄金锋
+【勋章类型】装备
+【入手条件】入手条件：旅程 >= 10
+【商店售价】300金币
+【等级1】1% 回帖旅程+1▕▏升级条件：消耗200血液
+【等级2】4% 回帖旅程+1 堕落+2▕▏升级条件：堕落≥20
+【 Max 】3% 回帖旅程+1`,
+'延长的线': `延长的线
+【勋章类型】装备
+【入手条件】无
+【商店售价】462金币
+【等级1】1% 回帖金币+1▕▏升级条件：消耗38咒术
+【等级2】勋章博物馆资料暂缺
+【等级3】5% 回帖金币+1▕▏升级条件：消耗130金币
+【等级4】勋章博物馆资料暂缺
+【 Max 】12% 回帖金币+1 血液+1`,
+'梦中的油纸': `梦中的油纸
+【勋章类型】资产
+【入手条件】入手条件：在线时间(小时) >= 61
+【商店售价】61金币
+【等级1】1% 回帖咒术+1▕▏升级条件：消耗61咒术
+【等级2】勋章博物馆资料暂缺
+【 Max 】6% 回帖金币+1 血液+1 咒术+1`,
+'平平无奇的哈士奇蛋': `平平无奇的哈士奇蛋
+【勋章类型】宠物
+【入手条件】无
+【商店售价】288金币
+【等级1】5% 回帖金币+1▕▏升级条件：消耗998金币
+【等级2】25% 回帖金币+2▕▏升级条件：金币≥1888
+【 Max 】50% 发帖金币+1`,
+'摩诃婆罗多': `摩诃婆罗多
+【勋章类型】场景&版块
+【入手条件】入手条件：旅程 >= 18
+【商店售价】100金币
+【等级1】1% 回帖旅程+1 堕落+1▕▏升级条件：消耗1旅程
+【等级2】勋章博物馆资料暂缺
+【等级3】2% 回帖堕落+1▕▏升级条件：消耗1堕落
+【等级4】勋章博物馆资料暂缺
+【等级5】2% 回帖旅程+1▕▏升级条件：消耗-1旅程
+【 Max 】2% 回帖旅程+1 堕落-1`,
 }
 
 var imgs =
@@ -7219,9 +7328,9 @@ var imgs =
     },
     '克苏鲁':
     {
-        "1":["https://img.gamemale.com/forum/202102/15/181437myoz5hv7qhm1c3v1.gif", 82,],
+        "1":["https://img.gamemale.com/album/202103/13/145545y22r383jtc2q2rh2.gif", 82,],
         "2":["https://img.gamemale.com/album/202103/13/145545nwwbwrxrfb41b96c.gif", 82,],
-        "3":["https://img.gamemale.com/forum/202102/15/181437na6xdxsh06rtzfaq.gif", 82,],
+        "3":["https://img.gamemale.com/album/202103/13/145556srzao9d99mwivvxt.gif", 82,],
         "4":["https://img.gamemale.com/album/202103/13/145555fe6uav6eyvs92kvh.gif", 82,],
         "Max":["https://img.gamemale.com/album/202103/13/145548karafmsnrlfnfjnn.gif", 124,],
     },
@@ -7575,7 +7684,7 @@ var imgs =
         "3":["https://img.gamemale.com/album/202111/30/152021djx7b94b92zo9wwh.gif", 124,],
         "4":["https://img.gamemale.com/album/202111/30/152021ax11ms1k6v7ez5na.gif", 124,],
         "5":["https://img.gamemale.com/album/202111/30/152022ohbzt9cexttcmqbj.gif", 124,],
-        "6":["https://img.gamemale.com/forum/202201/30/100909xrx7s5ssakj573sj.gif", 124,],
+        "6":["https://img.gamemale.com/album/202111/30/152022x2f21oyfyf3zsyz1.gif", 124,],
         "7":["https://img.gamemale.com/forum/202201/30/100910wnf3nzdede5j955f.gif", 124,],
         "8":["https://img.gamemale.com/album/202111/30/152022vd2dws6rrsre9z2d.gif", 124,],
         "Max":["https://img.gamemale.com/album/202111/30/152022nddshwwhdiistihc.gif", 124,],
@@ -9316,6 +9425,64 @@ var imgs =
         "4":["https://img.gamemale.com/album/202609/29/204236izzykmbk1l7l787z.gif", 40,],
         "5":["https://img.gamemale.com/album/202609/29/204237fakzb7tmk5qkfr7r.gif", 40,],
         "Max":["https://img.gamemale.com/album/202609/29/204237tc8q8c8sek5jkcuq.gif", 40,],
+    },
+    '『放血疗法』':
+    {
+        "Max":["https://img.gamemale.com/album/202611/13/150402pnnn15mg5511nw26.gif", 40,],
+    },
+    '不动明王・赵无极':
+    {
+        "1":["https://img.gamemale.com/album/202612/24/095832y0rm06rrg0zz0e03.gif", 40,],
+        "2":["https://img.gamemale.com/album/202612/24/095833pj4cehujzfz8818l.gif", 82,],
+        "Max":["https://img.gamemale.com/album/202612/24/095835e4ztm4xkca1c3kmk.gif", 124,],
+    },
+    '恩尼斯 德尔 玛（Ennis Del Mar）':
+    {
+        "1":["https://img.gamemale.com/album/202612/24/095842b3airvfpe00prips.gif", 40,],
+    },
+    '杰克 特威斯特（Jack Twist）':
+    {
+        "1":["https://img.gamemale.com/album/202612/24/095853f4k74ks7k0b34ou7.gif", 40,],
+        "Max":["https://img.gamemale.com/album/202612/24/095857r7dtx3dsp00wd3dt.gif", 124,],
+    },
+    '小白':
+    {
+        "1":["https://img.gamemale.com/album/202612/24/095930zztntyjec1numtkn.gif", 40,],
+        "2":["https://img.gamemale.com/album/202612/24/095931a1e22q4y944noa54.gif", 40,],
+        "Max":["https://img.gamemale.com/album/202612/24/095932e3aaogbw31sgvzos.gif", 82,],
+    },
+    '虎魄金锋':
+    {
+        "1":["https://img.gamemale.com/album/202612/24/095901bk7m32u0fq1fq0fm.gif", 40,],
+        "2":["https://img.gamemale.com/album/202612/24/095902hbujrhrruzr9yumm.gif", 40,],
+        "Max":["https://img.gamemale.com/album/202612/24/095902kd7o5j385dv5f815.gif", 40,],
+    },
+    '延长的线':
+    {
+        "1":["https://img.gamemale.com/album/202612/24/095938m72o0ddjdojj7hjj.gif", 40,],
+        "3":["https://img.gamemale.com/album/202612/24/095940xz7ww6bv6ktw7jtz.gif", 82,],
+        "Max":["https://img.gamemale.com/album/202612/24/095942yzoeklkl9c6y9c1k.gif", 82,],
+    },
+    '梦中的油纸':
+    {
+        "1":["https://img.gamemale.com/album/202612/24/095909xnl17kefeyvffc0l.gif", 40,],
+        "2":["https://img.gamemale.com/forum/202612/18/235346coo37unn3m49uofd.gif", 40,],
+        "Max":["https://img.gamemale.com/album/202612/24/095910twbn8qsb7e85anhb.gif", 40,],
+    },
+    '平平无奇的哈士奇蛋':
+    {
+        "1":["https://img.gamemale.com/album/202612/24/095923ulnplb50w0cwjxl0.gif", 40,],
+        "2":["https://img.gamemale.com/album/202612/24/095924f0iit0iuvk9gadm0.gif", 82,],
+        "Max":["https://img.gamemale.com/album/202612/24/095925jiv013khghxih0x0.gif", 82,],
+    },
+    '摩诃婆罗多':
+    {
+        "1":["https://img.gamemale.com/album/202612/24/095916firlb4abbuguaa5r.gif", 124,],
+        "2":["https://img.gamemale.com/forum/202612/26/000948l3ji8zbi82y0yatr.gif", 124,],
+        "3":["https://img.gamemale.com/album/202612/24/095919gmszwcuws76s7n3c.gif", 124,],
+        "4":["https://img.gamemale.com/forum/202612/26/001150fpmf3pom6p3b3tk3.gif", 124,],
+        "5":["https://img.gamemale.com/album/202612/24/095921jo1z2y4st5dxwcox.gif", 124,],
+        "Max":["https://img.gamemale.com/album/202612/24/095922r7m2mbr6eyrovoy9.gif", 124,],
     },
 };
 
