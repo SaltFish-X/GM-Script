@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GM论坛勋章百宝箱
 // @namespace    http://tampermonkey.net/
-// @version      2.8.10
+// @version      2.8.11
 // @updateURL    https://cdn.jsdelivr.net/gh/SaltFish-X/GM-Script@main/dist/%E2%98%86GM%E8%AE%BA%E5%9D%9B%E5%8B%8B%E7%AB%A0%E7%99%BE%E5%AE%9D%E7%AE%B1.user.js
 // @downloadURL  https://cdn.jsdelivr.net/gh/SaltFish-X/GM-Script@main/dist/%E2%98%86GM%E8%AE%BA%E5%9D%9B%E5%8B%8B%E7%AB%A0%E7%99%BE%E5%AE%9D%E7%AE%B1.user.js
 // @description  主要用于管理GM论坛的个人勋章，查看其他勋章属性请下载【勋章放大镜】
@@ -270,7 +270,12 @@
             "大侦探皮卡丘",
             "威尔·格雷厄姆",
             "凯文·沃克", "斯科特·温德尔",
-            "杜隆坦", "大白"
+            "杜隆坦", "大白",
+            "不动明王・赵无极",
+            "恩尼斯 德尔 玛（Ennis Del Mar）",
+            "杰克 特威斯特（Jack Twist）",
+            "小白",
+
         ],
         "Maid": [
             "梅格",
@@ -373,6 +378,9 @@
             "一袋粉末",
             "腐坏之剑",
             "深林の假面", "一捆蛛丝",
+            "虎魄金锋",
+            "延长的线",
+
         ],
         "Asset": [
             "知识大典",
@@ -458,7 +466,8 @@
             "捕梦笼",
             "辉光心相元石",
             "星莹水晶",
-            "深渊立方", "袋中の鱼", "超级名贵斑驳时钟"
+            "深渊立方", "袋中の鱼", "超级名贵斑驳时钟",
+            "梦中的油纸"
 
         ],
         "Pet": [
@@ -508,6 +517,7 @@
             "爱心的蛋",
             "全息投影蛋",
             "童年的蛋",
+            "平平无奇的哈士奇蛋",
         ],
         "Forum": [
             "质量效应三部曲",
@@ -542,6 +552,7 @@
             "女巫之路",
             "艾尔登法环",
             "炉石传说",
+            "摩诃婆罗多",
         ],
         "Gift": [
             "送情书",
