@@ -30,7 +30,7 @@
 // 勋章放大镜下载更新地址
 // https://greasyfork.org/zh-CN/scripts/516559
 // 镜像地址
-// https://gf.qytechs.cn/zh-CN/scripts/516559
+// https://cdn.jsdmirror.com/gh/SaltFish-X/GM-Script@main/dist/%E2%98%86GM%E8%AE%BA%E5%9D%9B%E5%8B%8B%E7%AB%A0%E6%94%BE%E5%A4%A7%E9%95%9C.user.js
 
 // TODO 上次补货时间
 (function () {
