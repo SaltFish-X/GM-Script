@@ -119,6 +119,62 @@
     "currency": "金币",
     "amount": 1
   },
+  "摩诃婆罗多": {
+    "currency": "金币",
+    "amount": 100
+  },
+  "平平无奇的哈士奇蛋": {
+    "currency": "金币",
+    "amount": 288
+  },
+  "延长的线": {
+    "currency": "金币",
+    "amount": 462
+  },
+  "虎魄金锋": {
+    "currency": "金币",
+    "amount": 300
+  },
+  "小白": {
+    "currency": "金币",
+    "amount": 325
+  },
+  "杰克 特威斯特（Jack Twist）": {
+    "currency": "金币",
+    "amount": 521
+  },
+  "恩尼斯 德尔 玛（Ennis Del Mar）": {
+    "currency": "金币",
+    "amount": 520
+  },
+  "不动明王・赵无极": {
+    "currency": "血液",
+    "amount": 666
+  },
+  "非洲之星": {
+    "currency": "",
+    "amount": 0
+  },
+  "涌动的石像核心": {
+    "currency": "",
+    "amount": 0
+  },
+  "落墨成章": {
+    "currency": "",
+    "amount": 0
+  },
+  "大肥鱼与小伙伴㊕": {
+    "currency": "",
+    "amount": 0
+  },
+  "验腐仪器": {
+    "currency": "金币",
+    "amount": 0
+  },
+  "『放血疗法』": {
+    "currency": "旅程",
+    "amount": 0
+  },
   "蘑菇舞会": {
     "currency": "",
     "amount": 0
@@ -1305,11 +1361,11 @@
   },
   "『任天堂Switch』灰黑√": {
     "currency": "金币",
-    "amount": 750
+    "amount": 100
   },
   "『任天堂Switch』红蓝√": {
     "currency": "金币",
-    "amount": 750
+    "amount": 100
   },
   "『日心说』": {
     "currency": "金币",

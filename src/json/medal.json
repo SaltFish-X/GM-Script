@@ -488,6 +488,369 @@
     }
   },
   {
+    "type": "场景&版块",
+    "no": "0720",
+    "url_tid": "202246",
+    "name": "摩诃婆罗多",
+    "date": "2026-12-26",
+    "buy_limit": "旅程≥18",
+    "price": "100金币",
+    "duration": "",
+    "levels": "【等级1】1% 回帖旅程+1 堕落+1▕▏升级条件：消耗1旅程\n【等级2】勋章博物馆资料暂缺\n【等级3】2% 回帖堕落+1▕▏升级条件：消耗1堕落\n【等级4】勋章博物馆资料暂缺\n【等级5】2% 回帖旅程+1▕▏升级条件：消耗-1旅程\n【 Max 】2% 回帖旅程+1 堕落-1",
+    "levels_img": {
+      "1": [
+        "https://img.gamemale.com/album/202612/24/095916firlb4abbuguaa5r.gif",
+        124
+      ],
+      "2": [
+        "https://img.gamemale.com/forum/202612/26/000948l3ji8zbi82y0yatr.gif",
+        124
+      ],
+      "3": [
+        "https://img.gamemale.com/album/202612/24/095919gmszwcuws76s7n3c.gif",
+        124
+      ],
+      "4": [
+        "https://img.gamemale.com/forum/202612/26/001150fpmf3pom6p3b3tk3.gif",
+        124
+      ],
+      "5": [
+        "https://img.gamemale.com/album/202612/24/095921jo1z2y4st5dxwcox.gif",
+        124
+      ],
+      "Max": [
+        "https://img.gamemale.com/album/202612/24/095922r7m2mbr6eyrovoy9.gif",
+        124
+      ]
+    }
+  },
+  {
+    "type": "宠物",
+    "no": "0719",
+    "url_tid": "202244",
+    "name": "平平无奇的哈士奇蛋",
+    "date": "2026-12-26",
+    "buy_limit": "",
+    "price": "288金币",
+    "duration": "",
+    "levels": "【等级1】5% 回帖金币+1▕▏升级条件：消耗998金币\n【等级2】25% 回帖金币+2▕▏升级条件：金币≥1888\n【 Max 】50% 发帖金币+1",
+    "levels_img": {
+      "1": [
+        "https://img.gamemale.com/album/202612/24/095923ulnplb50w0cwjxl0.gif",
+        40
+      ],
+      "2": [
+        "https://img.gamemale.com/album/202612/24/095924f0iit0iuvk9gadm0.gif",
+        82
+      ],
+      "Max": [
+        "https://img.gamemale.com/album/202612/24/095925jiv013khghxih0x0.gif",
+        82
+      ]
+    }
+  },
+  {
+    "type": "资产",
+    "no": "0718",
+    "url_tid": "202244",
+    "name": "延长的线",
+    "date": "2026-12-26",
+    "buy_limit": "在线时间≥61",
+    "price": "61金币",
+    "duration": "",
+    "levels": "【等级1】1% 回帖咒术+1▕▏升级条件：消耗61咒术\n【等级2】勋章博物馆资料暂缺\n【 Max 】6% 回帖金币+1 血液+1 咒术+1",
+    "levels_img": {
+      "1": [
+        "https://img.gamemale.com/album/202612/24/095909xnl17kefeyvffc0l.gif",
+        40
+      ],
+      "2": [
+        "https://img.gamemale.com/forum/202612/18/235346coo37unn3m49uofd.gif",
+        40
+      ],
+      "Max": [
+        "https://img.gamemale.com/album/202612/24/095910twbn8qsb7e85anhb.gif",
+        40
+      ]
+    }
+  },
+  {
+    "type": "装备",
+    "no": "0717",
+    "url_tid": "202243",
+    "name": "延长的线",
+    "date": "2026-12-26",
+    "buy_limit": "",
+    "price": "462金币",
+    "duration": "",
+    "levels": "【等级1】1% 回帖金币+1▕▏升级条件：消耗38咒术\n【等级2】勋章博物馆资料暂缺\n【等级3】5% 回帖金币+1▕▏升级条件：消耗130金币\n【等级4】勋章博物馆资料暂缺\n【 Max 】12% 回帖金币+1 血液+1",
+    "levels_img": {
+      "1": [
+        "https://img.gamemale.com/album/202612/24/095938m72o0ddjdojj7hjj.gif",
+        40
+      ],
+      "2": [
+        "",
+        40
+      ],
+      "3": [
+        "https://img.gamemale.com/album/202612/24/095940xz7ww6bv6ktw7jtz.gif",
+        82
+      ],
+      "4": [
+        "",
+        82
+      ],
+      "Max": [
+        "https://img.gamemale.com/album/202612/24/095942yzoeklkl9c6y9c1k.gif",
+        82
+      ]
+    }
+  },
+  {
+    "type": "装备",
+    "no": "0716",
+    "url_tid": "202242",
+    "name": "虎魄金锋",
+    "date": "2026-12-26",
+    "buy_limit": "旅程≥10",
+    "price": "300金币",
+    "duration": "",
+    "levels": "【等级1】1% 回帖旅程+1▕▏升级条件：消耗200血液\n【等级2】4% 回帖旅程+1 堕落+2▕▏升级条件：堕落≥20\n【 Max 】3% 回帖旅程+1",
+    "levels_img": {
+      "1": [
+        "https://img.gamemale.com/album/202612/24/095901bk7m32u0fq1fq0fm.gif",
+        40
+      ],
+      "2": [
+        "https://img.gamemale.com/album/202612/24/095902hbujrhrruzr9yumm.gif",
+        40
+      ],
+      "Max": [
+        "https://img.gamemale.com/album/202612/24/095902kd7o5j385dv5f815.gif",
+        82
+      ]
+    }
+  },
+  {
+    "type": "真人男从",
+    "no": "0715",
+    "url_tid": "202241",
+    "name": "小白",
+    "date": "2026-12-26",
+    "buy_limit": "发帖数≥79",
+    "price": "325金币",
+    "duration": "",
+    "levels": "【等级1】30% 回帖血液+1▕▏升级条件：主题数≥5\n【等级2】2% 回帖旅程+1▕▏升级条件：追随≥40\n【 Max 】3% 回帖旅程+1",
+    "levels_img": {
+      "1": [
+        "https://img.gamemale.com/album/202612/24/095930zztntyjec1numtkn.gif",
+        40
+      ],
+      "2": [
+        "https://img.gamemale.com/album/202612/24/095931a1e22q4y944noa54.gif",
+        40
+      ],
+      "Max": [
+        "https://img.gamemale.com/album/202612/24/095932e3aaogbw31sgvzos.gif",
+        82
+      ]
+    }
+  },
+  {
+    "type": "真人男从",
+    "no": "0714",
+    "url_tid": "202240",
+    "name": "杰克 特威斯特（Jack Twist）",
+    "date": "2026-12-26",
+    "buy_limit": "旅程≥19",
+    "price": "521金币",
+    "duration": "",
+    "levels": "【等级1】5% 回帖金币+1▕▏升级条件：消耗521血液\n【等级2】勋章博物馆资料暂缺\n【等级3】勋章博物馆资料暂缺\n【等级4】勋章博物馆资料暂缺\n【 Max 】12% 回帖金币+3 堕落+1",
+    "levels_img": {
+      "1": [
+        "https://img.gamemale.com/album/202612/24/095853f4k74ks7k0b34ou7.gif",
+        40
+      ],
+      "2": [
+        "",
+        40
+      ],
+      "3": [
+        "",
+        40
+      ],
+      "4": [
+        "",
+        40
+      ],
+      "Max": [
+        "https://img.gamemale.com/album/202612/24/095857r7dtx3dsp00wd3dt.gif",
+        124
+      ]
+    }
+  },
+  {
+    "type": "真人男从",
+    "no": "0713",
+    "url_tid": "202239",
+    "name": "恩尼斯 德尔 玛（Ennis Del Mar）",
+    "date": "2026-12-26",
+    "buy_limit": "旅程≥19",
+    "price": "520金币",
+    "duration": "",
+    "levels": "【等级1】5% 回帖血液+1▕▏升级条件：消耗521血液\n【等级2】勋章博物馆资料暂缺\n【等级3】勋章博物馆资料暂缺\n【等级4】勋章博物馆资料暂缺\n【 Max 】勋章博物馆资料暂缺",
+    "levels_img": {
+      "1": [
+        "https://img.gamemale.com/album/202612/24/095842b3airvfpe00prips.gif",
+        40
+      ],
+      "2": [
+        "",
+        40
+      ],
+      "3": [
+        "",
+        40
+      ],
+      "4": [
+        "",
+        40
+      ],
+      "Max": [
+        "",
+        124
+      ]
+    }
+  },
+  {
+    "type": "真人男从",
+    "no": "0712",
+    "url_tid": "202238",
+    "name": "不动明王・赵无极",
+    "date": "2026-12-26",
+    "buy_limit": "追随≥20",
+    "price": "666血液",
+    "duration": "",
+    "levels": "【等级1】5% 回帖血液+1、发帖血液+1▕▏升级条件：消耗66咒术\n【等级2】7% 回帖血液+2、发帖血液+2▕▏升级条件：消耗666血液\n【 Max 】13% 回帖血液+3、发帖血液+5",
+    "levels_img": {
+      "1": [
+        "https://img.gamemale.com/album/202612/24/095832y0rm06rrg0zz0e03.gif",
+        40
+      ],
+      "2": [
+        "https://img.gamemale.com/album/202612/24/095833pj4cehujzfz8818l.gif",
+        82
+      ],
+      "Max": [
+        "https://img.gamemale.com/album/202612/24/095835e4ztm4xkca1c3kmk.gif",
+        124
+      ]
+    }
+  },
+  {
+    "type": "奖品",
+    "no": "0711",
+    "url_tid": "201022",
+    "name": "非洲之星",
+    "date": "2026-12-06",
+    "buy_limit": "2026年<a href=\"/thread-200332-1-1.html\" target=\"_blank\">【星矿神移】</a>活动优胜奖",
+    "price": "",
+    "duration": "",
+    "levels": "【 Max 】2% 回帖金币+1",
+    "levels_img": {
+      "Max": [
+        "https://img.gamemale.com/album/202612/04/215746csaqses6kgq3kzwg.gif",
+        40
+      ]
+    }
+  },
+  {
+    "type": "奖品",
+    "no": "0710",
+    "url_tid": "201021",
+    "name": "涌动的石像核心",
+    "date": "2026-12-06",
+    "buy_limit": "2026年<a href=\"/thread-200332-1-1.html\" target=\"_blank\">【星矿神移】</a>活动参与奖",
+    "price": "",
+    "duration": "",
+    "levels": "【 Max 】1% 发帖金币+1",
+    "levels_img": {
+      "Max": [
+        "https://img.gamemale.com/album/202612/04/215747r9l2o0j20os0j2gc.gif",
+        40
+      ]
+    }
+  },
+  {
+    "type": "奖品",
+    "no": "0709",
+    "url_tid": "200884",
+    "name": "落墨成章",
+    "date": "2026-12-04",
+    "buy_limit": "参与文学区长期版块<a href=\"/thread-200280-1-1.html\" target=\"_blank\">征文活动</a>",
+    "price": "",
+    "duration": "75天",
+    "levels": "【 Max 】20% 回帖金币+1 血液+1、发帖金币+1 血液+1",
+    "levels_img": {
+      "Max": [
+        "https://img.gamemale.com/album/202612/08/151329gyq8q8evvzs8so8q.gif",
+        40
+      ]
+    }
+  },
+  {
+    "type": "奖品",
+    "no": "0708",
+    "url_tid": "200278",
+    "name": "大肥鱼与小伙伴㊕",
+    "date": "2026-11-23",
+    "buy_limit": "参与参与CGAI板块长期活动<a href=\"/thread-199785-1-1.html\" target=\"_blank\">【笔自己画】</a>",
+    "price": "",
+    "duration": "75天",
+    "levels": "【 Max 】20% 回帖金币+1 血液+1、发帖金币+1 血液+1",
+    "levels_img": {
+      "Max": [
+        "https://img.gamemale.com/album/202611/23/114147j856a8b506ucrb55.gif",
+        40
+      ]
+    }
+  },
+  {
+    "type": "奖品",
+    "no": "0707",
+    "url_tid": "199853",
+    "name": "验腐仪器",
+    "date": "2026-11-14",
+    "buy_limit": "参与活动<a href=\"/thread-199098-1-1.html\" target=\"_blank\">【放血疗法】</a>",
+    "price": "0金币",
+    "duration": "",
+    "levels": "【 Max 】1% 回帖血液+1、发帖血液+1",
+    "levels_img": {
+      "Max": [
+        "https://img.gamemale.com/album/202611/13/150329jxbk5it3384kit8s.gif",
+        40
+      ]
+    }
+  },
+  {
+    "type": "剧情",
+    "no": "0706",
+    "url_tid": "199538",
+    "name": "『放血疗法』",
+    "date": "2026-11-08",
+    "buy_limit": "<a href=\"/thread-199098-1-1.html\" target=\"_blank\">【放血疗法】</a>的限定纪念勋章(血液≥1)",
+    "price": "0旅程",
+    "duration": "",
+    "levels": "【 Max 】100% 发帖血液+0",
+    "levels_img": {
+      "Max": [
+        "https://img.gamemale.com/album/202611/13/150402pnnn15mg5511nw26.gif",
+        40
+      ]
+    }
+  },
+  {
     "type": "奖品",
     "no": "0705",
     "url_tid": "197966",
@@ -8155,8 +8518,8 @@
     "url_tid": "108202",
     "name": "『任天堂Switch』灰黑√",
     "date": "2023-3-14",
-    "buy_limit": "金币≥1000",
-    "price": "750金币",
+    "buy_limit": "咒术≥20",
+    "price": "100金币",
     "levels": "【等级 初级】无属性▕▏升级条件：消耗0灵魂\n【等级1】2% 回帖旅程+1▕▏升级条件：灵魂≥1\n【 Max 】2% 回帖旅程+1、发帖灵魂+1",
     "levels_img": {
       "1": [
@@ -8179,8 +8542,8 @@
     "url_tid": "108201",
     "name": "『任天堂Switch』红蓝√",
     "date": "2023-3-14",
-    "buy_limit": "金币≥1000",
-    "price": "750金币",
+    "buy_limit": "咒术≥20",
+    "price": "100金币",
     "levels": "【等级 初级】无属性▕▏升级条件：消耗0灵魂\n【等级1】2% 回帖知识+1▕▏升级条件：灵魂≥1\n【 Max 】2% 回帖知识+1、发帖灵魂+1",
     "levels_img": {
       "1": [
@@ -9649,7 +10012,7 @@
         124
       ],
       "9": [
-        "https://thumbsnap.com/i/LiDVpRtA.gif?0527",
+        "https://img.gamemale.com/album/202201/26/150830mh4uiiuma2a2uhqa.gif",
         124
       ],
       "10": [
@@ -9921,7 +10284,7 @@
         124
       ],
       "4": [
-        "https://img.gamemale.com/forum/202201/30/100903l97yaqan99gmgima.gif",
+        "https://img.gamemale.com/album/202111/30/152021ax11ms1k6v7ez5na.gif",
         124
       ],
       "5": [
@@ -13265,7 +13628,7 @@
         40
       ],
       "2": [
-        "https://img.gamemale.com/forum/201910/15/155122f6ois6l66o97l66t.gif",
+        "https://img.gamemale.com/album/201908/07/000452jboac66ztqfffibr.gif",
         40
       ],
       "3": [
@@ -16355,7 +16718,7 @@
         82
       ],
       "4": [
-        "",
+        "https://img.gamemale.com/album/201407/15/031657y932993lfxfp9l6k.gif",
         82
       ],
       "5": [
@@ -16857,7 +17220,7 @@
         124
       ],
       "7": [
-        "",
+        "https://img.gamemale.com/album/201406/22/042249ctxcfowxyznfq5aj.gif",
         124
       ],
       "8": [
@@ -18054,7 +18417,7 @@
     "date": "2015-4-25",
     "buy_limit": "无",
     "price": "500金币",
-    "levels": "【等级1】10% 发帖咒术+3▕▏升级条件：知识≥5\n【等级2】20% 发帖咒术+3▕▏升级条件：知识≥10\n【等级3】30% 发帖咒术+3▕▏升级条件：知识≥15\n【等级4】40% 发帖咒术+3▕▏升级条件：知识≥30\n【等级5】50% 发帖咒术+3▕▏升级条件：知识≥50\n【等级6】60% 发帖咒术+3▕▏升级条件：堕落≥30\n【 Max 】30% 发帖咒术+3",
+    "levels": "【等级1】10% 发帖咒术+3▕▏升级条件：知识≥5\n【等级2】20% 发帖咒术+3▕▏升级条件：知识≥10\n【等级3】30% 发帖咒术+3▕▏升级条件：知识≥15\n【等级4】40% 发帖咒术+3▕▏升级条件：知识≥30\n【等级5】50% 发帖咒术+3▕▏升级条件：知识≥50\n【等级6】60% 发帖咒术+3▕▏升级条件：堕落≥30\n【等级7】40% 发帖咒术+3▕▏升级条件：堕落≥50\n【 Max 】30% 发帖咒术+3",
     "levels_img": {
       "1": [
         "https://img.gamemale.com/album/201401/01/135939kvn26zlvee6w0xvq.gif",
@@ -18078,6 +18441,10 @@
       ],
       "6": [
         "https://img.gamemale.com/album/201401/01/140020jpjnqc2nykzll38j.gif",
+        40
+      ],
+      "7": [
+        "https://img.gamemale.com/album/201401/01/140027jw00h0vmccc70kkl.gif",
         40
       ],
       "Max": [
