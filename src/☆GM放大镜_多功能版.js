@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GM-勋章放大镜-黑
 // @namespace    https://docs.scriptcat.org/
-// @version      2.4.3
+// @version      2.4.4
 // @description  暗黑模式的勋章放大镜
 // @author       1:轶致2:咸鱼鱼3:哈哈哈哈_
 // @match        *://*.gamemale.com/*
@@ -478,7 +478,7 @@ const medalData = [
         "type": "资产",
         "no": "0718",
         "url_tid": "202244",
-        "name": "延长的线",
+        "name": "梦中的油纸",
         "date": "2026-12-26",
         "buy_limit": "在线时间≥61",
         "price": "61金币",
@@ -521,7 +521,7 @@ const medalData = [
         "levels_img": {
             "1":["https://img.gamemale.com/album/202612/24/095901bk7m32u0fq1fq0fm.gif", 40],
             "2":["https://img.gamemale.com/album/202612/24/095902hbujrhrruzr9yumm.gif", 40],
-            "Max":["https://img.gamemale.com/album/202612/24/095902kd7o5j385dv5f815.gif", 82]
+            "Max":["https://img.gamemale.com/album/202612/24/095902kd7o5j385dv5f815.gif", 40]
         }
     },
     {
